@@ -1,0 +1,21 @@
+{
+  "name": "kishola-hardware",
+  "version": "1.0.0",
+  "description": "Kishola Hardware - Hardware Shop Management System",
+  "main": "server.js",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-mysql-session": "^3.0.3",
+    "express-session": "^1.18.1",
+    "mysql2": "^3.27.0"
+  },
+  "overrides": {
+    "mysql2": "$mysql2"
+  }
+}

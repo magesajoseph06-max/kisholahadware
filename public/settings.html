@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings - Kishola Hardware</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main>
+    <div class="topbar"><h1>Settings</h1><span id="who"></span></div>
+    <div class="card">
+      <div class="tabs">
+        <button type="button" data-tab="shop" class="manage">Shop Info</button>
+        <button type="button" data-tab="password">Change Password</button>
+        <button type="button" data-tab="backup" class="super">Database Backup</button>
+      </div>
+      <form id="shop" class="tab">
+        <div class="field"><label for="shop_name">Shop Name</label><input id="shop_name" name="shop_name" required maxlength="100"></div>
+        <div class="field"><label for="tagline">Tagline</label><input id="tagline" name="tagline" maxlength="150"></div>
+        <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" maxlength="30"></div>
+        <div class="field"><label for="address">Address</label><textarea id="address" name="address" maxlength="255"></textarea></div>
+        <button class="btn">Save Settings</button>
+      </form>
+      <form id="password" class="tab" hidden>
+        <div class="field"><label for="current">Current password</label><input id="current" name="current" type="password" required autocomplete="current-password"></div>
+        <div class="field"><label for="next">New password (8+ characters)</label><input id="next" name="next" type="password" required minlength="8" maxlength="72" autocomplete="new-password"></div>
+        <div class="field"><label for="confirm">Repeat new password</label><input id="confirm" name="confirm" type="password" required autocomplete="new-password"></div>
+        <button class="btn">Change Password</button>
+      </form>
+      <div id="backup" class="tab" hidden>
+        <p class="field">Download a copy of all shop data as a .sql file. Keep it in a safe place.</p>
+        <a class="btn" href="/api/settings/backup">Download Backup</a>
+      </div>
+    </div>
+  </main>
+  <script src="/js/app.js"></script>
+  <script src="/js/settings.js"></script>
+</body>
+</html>

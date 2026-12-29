@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products - Kishola Hardware</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main>
+    <div class="topbar"><h1>Products</h1><button class="btn manage" id="add">+ Add Product</button></div>
+    <div class="card">
+      <div class="field"><input id="search" type="search" placeholder="Search product or category..." aria-label="Search products"></div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>#</th><th>Product</th><th>Category</th><th class="num">Price</th><th class="num">Stock</th><th class="manage">Action</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table></div>
+    </div>
+    <dialog id="dialog">
+      <form id="form">
+        <h2 id="dialogTitle">Add Product</h2>
+        <div class="form-grid">
+          <div><label for="name">Product</label><input id="name" name="name" required maxlength="120"></div>
+          <div><label for="category">Category</label><input id="category" name="category" required maxlength="60" list="categories"><datalist id="categories"></datalist></div>
+          <div><label for="unit">Unit (bags, kg, pcs)</label><input id="unit" name="unit" required maxlength="20"></div>
+          <div><label for="price">Selling price (TSh)</label><input id="price" name="price" type="number" min="0.01" step="0.01" required></div>
+          <div><label for="cost_price">Buying price (TSh)</label><input id="cost_price" name="cost_price" type="number" min="0" step="0.01" required></div>
+          <div><label for="stock">Stock</label><input id="stock" name="stock" type="number" min="0" step="0.01" required></div>
+          <div><label for="reorder_level">Low stock alert at</label><input id="reorder_level" name="reorder_level" type="number" min="0" step="0.01" required></div>
+        </div>
+        <div class="actions"><button type="button" class="btn outline" id="cancel">Cancel</button><button class="btn">Save Product</button></div>
+      </form>
+    </dialog>
+  </main>
+  <script src="/js/app.js"></script>
+  <script src="/js/products.js"></script>
+</body>
+</html>

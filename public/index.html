@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login - Kishola Hardware</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="login-page">
+    <form class="login-box" id="form">
+      <div id="logo"></div>
+      <h1>KISHOLA HARDWARE</h1>
+      <p>Management System</p>
+      <input name="login" placeholder="Email or Username" aria-label="Email or Username" autocomplete="username" required autofocus>
+      <div class="pw">
+        <input name="password" id="password" type="password" placeholder="Password" aria-label="Password" autocomplete="current-password" required>
+        <button type="button" id="eye" aria-label="Show password"></button>
+      </div>
+      <button class="btn block">Login</button>
+      <button type="button" class="link" id="forgot">Forgot Password?</button>
+      <div class="msg" id="msg" role="alert"></div>
+    </form>
+  </div>
+  <script src="/js/app.js"></script>
+  <script src="/js/login.js"></script>
+</body>
+</html>

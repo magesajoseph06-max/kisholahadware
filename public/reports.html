@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reports - Kishola Hardware</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main>
+    <div class="topbar"><h1>Reports</h1><span id="who"></span></div>
+    <form class="filters" id="form">
+      <div><label for="from">From</label><input id="from" name="from" type="date" required></div>
+      <div><label for="to">To</label><input id="to" name="to" type="date" required></div>
+      <button class="btn">Generate Report</button>
+      <button type="button" class="btn outline" data-days="1">Daily</button>
+      <button type="button" class="btn outline" data-days="7">Weekly</button>
+      <button type="button" class="btn outline" data-days="month">Monthly</button>
+      <button type="button" class="btn outline" id="print">Print</button>
+    </form>
+    <p id="period" style="color:#fff;margin:14px 0"></p>
+    <div class="stats" id="stats"></div>
+  </main>
+  <script src="/js/app.js"></script>
+  <script src="/js/reports.js"></script>
+</body>
+</html>
